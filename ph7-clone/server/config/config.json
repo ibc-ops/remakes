@@ -1,0 +1,23 @@
+{
+  "development": {
+    "username": "TWP_Critter",
+    "password": "WelcomeBobsledGelding96!",
+    "database": "TWP",
+    "host": "localhost",
+    "dialect": "mysql"
+  },
+  "test": {
+    "username": "TWP_Critter",
+    "password": "WelcomeBobsledGelding96!",
+    "database": "TWP_test",
+    "host": "localhost",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "TWP_Critter",
+    "password": "WelcomeBobsledGelding96!",
+    "database": "TWP_prod",
+    "host": "localhost",
+    "dialect": "mysql"
+  }
+}

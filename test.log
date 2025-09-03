@@ -1,0 +1,28 @@
+yarn run v1.22.22
+$ NODE_ENV=test jest
+jest-haste-map: Haste module naming collision: server
+  The following files share their name; please adjust your hasteImpl:
+    * <rootDir>/package.json
+    * <rootDir>/ph7-clone/server/ph7-clone/server/ph7-clone/server/ph7-clone/server/package.json
+
+FAIL test/auth.test.js
+  ● Test suite failed to run
+
+    Cannot find module 'supertest' from 'test/auth.test.js'
+
+    > 1 | const request = require('supertest');
+        |                 ^
+      2 | const app = require('../index');
+      3 | const db = require('../models');
+      4 |
+
+      at Resolver._throwModNotFoundError (../../../home/jules/.nvm/versions/node/v22.17.1/lib/node_modules/jest/node_modules/jest-resolve/build/index.js:863:11)
+      at Object.require (test/auth.test.js:1:17)
+
+Test Suites: 1 failed, 1 total
+Tests:       0 total
+Snapshots:   0 total
+Time:        0.367 s
+Ran all test suites.
+error Command failed with exit code 1.
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
